@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>tstrausbaugh@straustech.net</email>
+		<name>tstrausbaugh</name>
+	</maintainer>
+	<longdescription lang="en">
+Grafana Alloy, built from source. Ebuild, acct-user/acct-group and the nodejs
+eclasses come from inode64-overlay (Fco. Javier Felix, web@inode64.com); the
+vendor and node_modules tarballs are hosted by inode64.com.
+	</longdescription>
+	<use>
+		<flag name="systemd">Read the systemd journal (loki.source.journal) through <pkg>sys-apps/systemd</pkg></flag>
+	</use>
+	<upstream>
+		<remote-id type="github">grafana/alloy</remote-id>
+	</upstream>
+</pkgmetadata>
