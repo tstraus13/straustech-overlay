@@ -7,6 +7,8 @@ After=network-online.target
 [Service]
 Restart=always
 User=alloy
+# read the journal (loki.source.journal); systemd only, so OpenRC users get no extra group
+SupplementaryGroups=systemd-journal
 Environment=HOSTNAME=%H
 EnvironmentFile=-/etc/default/alloy
 WorkingDirectory=/var/lib/alloy

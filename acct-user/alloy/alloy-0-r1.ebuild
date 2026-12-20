@@ -6,8 +6,7 @@ EAPI=8
 inherit acct-user
 
 ACCT_USER_ID=995
-# systemd-journal: read the journal for loki.source.journal
-ACCT_USER_GROUPS=( alloy systemd-journal )
+ACCT_USER_GROUPS=( alloy )
 ACCT_USER_HOME=/var/lib/alloy
 DESCRIPTION="Alloy Daemon"
 
