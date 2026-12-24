@@ -65,3 +65,17 @@ src_install() {
 	done
 	domenu usr/share/applications/${MY_PN}.desktop
 }
+
+pkg_postinst() {
+	xdg_pkg_postinst
+
+	if [[ -z ${REPLACING_VERSIONS} ]]; then
+		elog "Radicle Desktop needs a running SSH agent, which holds your unlocked key."
+		elog "Without one it stops with \"ssh agent not running\", also at the end of"
+		elog "creating an identity (which is saved nevertheless)."
+		elog
+		elog "In Plasma, enable SSH_AGENT in"
+		elog "${EROOT}/etc/xdg/plasma-workspace/env/10-agent-startup.sh"
+		elog "and log in again. To try it once: ssh-agent radicle-desktop"
+	fi
+}
