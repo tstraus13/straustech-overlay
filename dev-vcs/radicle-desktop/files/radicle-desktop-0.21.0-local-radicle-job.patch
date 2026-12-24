@@ -1,0 +1,24 @@
+Use the copy of radicle-job that src_prepare puts in WORKDIR.
+
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -3,8 +3,7 @@
+ resolver = "2"
+ 
+ [patch.crates-io.radicle-job]
+-git = "https://seed.radicle.dev/z2UcCU1LgMshWvXj6hXSDDrwB8q8M"
+-rev = "refs/namespaces/z6MkwPUeUS2fJMfc2HZN1RQTQcTTuhw4HhPySB8JeUg2mVvx/refs/heads/patches/2f43a4ac4d291d799a9e59c3bb45b803f0594db5"
++path = "../../radicle-job"
+ 
+ [workspace.package]
+ edition = "2024"
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -4746,7 +4746,6 @@
+ [[package]]
+ name = "radicle-job"
+ version = "0.8.0"
+-source = "git+https://seed.radicle.dev/z2UcCU1LgMshWvXj6hXSDDrwB8q8M?rev=refs%2Fnamespaces%2Fz6MkwPUeUS2fJMfc2HZN1RQTQcTTuhw4HhPySB8JeUg2mVvx%2Frefs%2Fheads%2Fpatches%2F2f43a4ac4d291d799a9e59c3bb45b803f0594db5#86fa3bd39cc45a8dc91c0a6857706a0b63207ab3"
+ dependencies = [
+  "chrono",
+  "clap",
