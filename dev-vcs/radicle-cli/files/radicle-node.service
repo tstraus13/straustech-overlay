@@ -1,0 +1,14 @@
+[Unit]
+Description=Radicle Node
+Documentation=man:radicle-node(1)
+
+[Service]
+ExecStart=/usr/bin/radicle-node
+KillMode=process
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+MemoryDenyWriteExecute=true
+
+[Install]
+WantedBy=default.target
